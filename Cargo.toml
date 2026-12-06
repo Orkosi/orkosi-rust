@@ -1,0 +1,16 @@
+[package]
+name = "orkosi"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "The official Rust library for the Orkosi API: create products, run tasks, publish to social networks and manage ads from your own code."
+license = "MIT"
+repository = "https://github.com/Orkosi/orkosi-rust"
+homepage = "https://orkosi.com/build-with"
+readme = "README.md"
+keywords = ["orkosi", "sdk", "api", "ai-agents", "mcp"]
+categories = ["api-bindings", "web-programming::http-client"]
+
+[dependencies]
+serde_json = "1"
+ureq = { version = "3", default-features = false, features = ["rustls"] }
